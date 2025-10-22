@@ -1,0 +1,7 @@
+venv_dashboard/
+venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.pkl
+*.pyc
